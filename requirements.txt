@@ -1,0 +1,10 @@
+langchain-openai>=0.3
+langgraph>=0.2
+openai>=1.40
+blobfile
+numpy
+pandas
+jinja2
+requests
+tqdm
+python-dotenv

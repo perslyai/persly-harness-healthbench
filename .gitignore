@@ -1,0 +1,9 @@
+third_party/
+results/
+data/
+loop/PROGRESS.md
+loop/log_*.txt
+loop/STOP
+__pycache__/
+*.pyc
+.env
